@@ -1,4 +1,4 @@
-*This project has been created as part of 42 cirriculum by Doha Baniyasee .*
+*This project has been created as part of 42 cirriculum by Doha Baniyaseen.*
 
 # Printf
 
